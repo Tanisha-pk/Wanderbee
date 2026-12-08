@@ -5,6 +5,7 @@ const loginBtnModal=document.querySelector('.login-btn-modal');
 const closeBtnModal=document.querySelector('.close-btn-modal');
 const profileBox = document.querySelector('.Profile-box');
 const avatarCircle = document.querySelector('.Avatar-circle');
+const alertbox = document.querySelector('.alert-box');
 
 registerLink.addEventListener('click',()=>authModal.classList.add('slide'));
 loginLink.addEventListener('click',()=>authModal.classList.remove('slide'));
@@ -13,3 +14,10 @@ loginBtnModal.addEventListener('click',()=>authModal.classList.add('show'));
 closeBtnModal.addEventListener('click',()=>authModal.classList.remove('show','slide'));
 
 avatarCircle.addEventListener('click',()=>profileBox.classList.toggle('show'));
+
+setTimeout(()=> alertbox.classList.add('show'), 50);
+
+setTimeout(()=> {
+    alertbox.classList.remove('show');
+    setTimeout(()=> alertbox.remove(), 1000);
+},6000);

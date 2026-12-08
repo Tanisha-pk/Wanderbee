@@ -269,7 +269,15 @@ nav a{
     z-index: 100;
     overflow: hidden;
     font-weight: 500;
+    transform: translateY(calc(-100% - 35px));
+    trasnsiton: .5s ease;
 }
+
+.alert-box.show {
+    transform: translateY(0);
+   
+}
+
 
 .alert {
     position: relative; /* ADDED: Enables absolute positioning inside this box */
